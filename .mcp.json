@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "xgenia": {
+      "type": "http",
+      "url": "https://agent.xgenia.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.mcp_key}"
+      }
+    }
+  }
+}

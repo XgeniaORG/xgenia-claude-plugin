@@ -1,0 +1,23 @@
+{
+  "name": "xgenia",
+  "displayName": "XGENIA",
+  "version": "1.0.0",
+  "description": "Build slot and casino games with Claude in the XGENIA editor. Adds XGENIA's builder tools, which act live on the game open in your editor, and the skill that tells Claude how to use them.",
+  "author": {
+    "name": "XGENIA",
+    "url": "https://xgenia.com"
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://xgenia.com/privacy-policy",
+  "homepage": "https://docsapp.xgenia.com/nodes/ai-agents/claude-code",
+  "keywords": ["xgenia", "game", "slots", "casino", "mcp"],
+  "userConfig": {
+    "mcp_key": {
+      "type": "string",
+      "title": "XGENIA MCP key",
+      "description": "Your personal key (starts with xg_mcp_). Get it in the XGENIA editor under Connect Claude Code.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

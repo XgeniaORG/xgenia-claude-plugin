@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "xgenia",
+  "description": "XGENIA for Claude Code.",
+  "owner": { "name": "XGENIA" },
+  "plugins": [
+    {
+      "name": "xgenia",
+      "description": "Build slot and casino games with Claude in the XGENIA editor.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
