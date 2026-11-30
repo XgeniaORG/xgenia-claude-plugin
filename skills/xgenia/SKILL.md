@@ -30,5 +30,6 @@ game, making art, building, verifying) and this user's own rules and taste. Foll
 ## If the tools are missing or refuse
 
 - No `xgenia` tools: the plugin's MCP key is missing or wrong. The user sets it in `/plugin` (XGENIA →
-  configure). The key comes from the XGENIA editor, under Connect Claude Code.
+  configure). The key comes from the XGENIA editor: the Claude button in the chat panel, then
+  "Copy key for the Claude plugin".
 - The tools answer but nothing happens: the XGENIA editor must be open and signed in, with a project open.

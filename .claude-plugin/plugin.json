@@ -15,7 +15,7 @@
     "mcp_key": {
       "type": "string",
       "title": "XGENIA MCP key",
-      "description": "Your personal key (starts with xg_mcp_). Get it in the XGENIA editor under Connect Claude Code.",
+      "description": "Your personal key (starts with xg_mcp_). In the XGENIA editor's chat panel, press the Claude button and choose Copy key for the Claude plugin.",
       "sensitive": true,
       "required": true
     }

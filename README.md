@@ -10,7 +10,8 @@ The plugin adds:
 ## Requirements
 
 - The XGENIA editor, installed and signed in.
-- An XGENIA MCP key (starts with `xg_mcp_`). Get it in the editor under **Connect Claude Code**.
+- An XGENIA MCP key (starts with `xg_mcp_`). In the editor's chat panel, press the
+  **Claude** button and choose **Copy key for the Claude plugin**. Copying a new key replaces your previous one.
 
 ## Install
 
